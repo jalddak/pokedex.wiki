@@ -10,8 +10,9 @@ git commit -m "커밋 메세지"
 ```bash
 git checkout <병합할 브랜치명>
 git merge <작업한 브랜치명> -m "병합 커밋 메시지"
-
-ex)
+```
+##### 예시
+```bash
 git checkout -b <develop>
 git merge <feature/login> -m "병합 커밋 메시지"
 ```
