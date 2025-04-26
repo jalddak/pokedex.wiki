@@ -1,3 +1,2 @@
-# Pokedex Wiki
-
-- [git]
+# 가이드
+- [git](git)
