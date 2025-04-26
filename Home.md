@@ -1,6 +1,5 @@
 # 📚 Wiki 메뉴
 
-- [홈](Home)
 - [설정](Settings)
 - [사용법](Usage)
 - [기록](Report)
