@@ -2,8 +2,7 @@
 
 ## ⚙️ 설정 / 가이드
 
-<details>
-<summary>| git 설정 / 가이드 |</summary> 
+<details><summary>git 설정 / 가이드</summary> 
 
 - [[git] 로컬 프로젝트와 원격 저장소 연결 가이드](git_init)
 
