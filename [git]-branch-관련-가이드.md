@@ -32,8 +32,7 @@ git branch
 ## 5. 원격 브랜치와 연결
 
 ```bash
-git pull origin <원격 브랜치명>     # 
-git push -u origin <원격 브랜치명>  #
+git push -u origin <원격 브랜치명>
 
 ```
 - 원격 브랜치명과 로컬 브랜치명이 달라도 연결되긴 하지만, 통일 하는게 좋다.
