@@ -2,6 +2,7 @@
 
 [#1](https://github.com/jalddak/pokedex/issues/1)
 
+### UsernameValidator
 ```java
 @Component
 public class UsernameValidator implements ConstraintValidator<Username, String> {
