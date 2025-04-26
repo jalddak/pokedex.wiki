@@ -2,7 +2,9 @@
 
 [#1](https://github.com/jalddak/pokedex/issues/1)
 
-### UsernameValidator
+## 🧐 커스텀 인터페이스 검증기 만들기
+
+- ### UsernameValidator
 ```java
 @Component
 public class UsernameValidator implements ConstraintValidator<Username, String> {
