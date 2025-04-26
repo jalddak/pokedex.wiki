@@ -4,10 +4,25 @@
 
 ## 🧐 커스텀 인터페이스 검증기 만들기
 
-- ### UsernameValidator
+- ### ex) Username
 ```java
-@Component
-public class UsernameValidator implements ConstraintValidator<Username, String> {
+@Target({ElementType.FIELD, ElementType.PARAMETER})        // 검증 대상이 사용되는 위치
+@Retention(RetentionPolicy.RUNTIME)                        // 어느 시점에 사용될지
+@Constraint(validatedBy = UsernameValidator.class)         // ConstraintValidator 클래스를 지정
+public @interface Username {
+    String message() default "한글, 영문, 한글+숫자 또는 영문+숫자 조합만 가능합니다.";
+
+    Class<?>[] groups() default {};
+
+    Class<? extends Payload>[] payload() default {};
+}
+
+```
+
+- ### ex) UsernameValidator
+```java
+@Component //싱글톤으로 사용되도 문제 없음
+public class UsernameValidator implements ConstraintValidator<Username, String> { // ConstraintValidator<어노테이션 이름, 검증 대상 클래스>
     private static final Pattern KOREAN_ONLY = Pattern.compile("^[가-힣]+$");
     private static final Pattern ENGLISH_ONLY = Pattern.compile("^[a-zA-Z]+$");
     private static final Pattern KOREAN_NUMERIC = Pattern.compile("^(?=.*[가-힣])[가-힣0-9]+$");
@@ -25,3 +40,6 @@ public class UsernameValidator implements ConstraintValidator<Username, String> 
     }
 }
 ```
+
+- 만드는 방법이 어렵진 않은데, 문자열 비교는 정규식을 써야해서 chat GPT를 이용하는게 편하다고 생각됨.
+
