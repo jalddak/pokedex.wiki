@@ -1,1 +1,5 @@
-- ## 관련 이슈 번호: #1
+## 📎 이슈링크
+
+# 이슈 링크
+
+[#1](https://github.com/jalddak/pokedex/issues/1)
