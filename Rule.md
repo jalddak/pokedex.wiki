@@ -11,6 +11,8 @@ test     | 테스트 코드 추가/수정
 chore    | 빌드, 설정, 기타 작업
 ```
 
+- pr merge 할 때는 `chore: merge 'feature/abc' -> 'develop' (#PR번호) - (#연관이슈번호, #연관이슈번호 ... )` 이런식으로 작성
+
 ## git branch 명 규칙
 
 - `feature/login` 처럼 `목적/관련기능` 으로 작성
