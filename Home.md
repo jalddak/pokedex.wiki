@@ -4,6 +4,7 @@
 
 ## 📝 기록
 
+- ### [프로젝트](Project)
 - ### [공부](Study)
 - ### [트러블슈팅](TroubleShooting)
 
